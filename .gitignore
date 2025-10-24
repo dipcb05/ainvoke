@@ -1,0 +1,86 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnpm-debug.log*
+
+# Build output
+dist/
+build/
+out/
+tmp/
+temp/
+
+# Runtime data
+logs/
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor folders and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Optional caches and coverage
+.cache/
+coverage/
+.nyc_output/
+.eslintcache/
+.stylelintcache/
+
+# TypeScript
+*.tsbuildinfo
+
+# Next.js / Nuxt / Remix / Vite / Astro
+.next/
+.nuxt/
+.vercel/
+.netlify/
+out/
+.svelte-kit/
+.vite/
+dist/
+.astro/
+
+# PM2 logs
+pids/
+*.pid
+*.pid.lock
+
+# Misc
+*.tgz
+*.swp
+*.bak
+*.tmp
+*.orig
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# Firebase / Amplify / AWS
+.firebase/
+amplify/#current-cloud-backend
+amplify/backend/.config/local-*
+.aws/
+
+# Local environment tools
+.local/
