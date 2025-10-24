@@ -1,0 +1,24 @@
+{
+  "name": "ai-api-debugger",
+  "version": "1.0.0",
+  "description": "AI-Driven API Debugger - A Postman alternative with AI-powered insights",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:ai": "cd ai-service && python -m uvicorn main:app --reload --port 8001",
+    "build": "cd frontend && npm run build",
+    "start": "cd frontend && npm start",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ]
+}
